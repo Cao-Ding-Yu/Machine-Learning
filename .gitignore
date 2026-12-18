@@ -61,17 +61,6 @@ wandb/
 mlruns/
 lightning_logs/
 
-# ---------- 数据集（体积大，不入库） ----------
-data/
-datasets/
-*.csv
-*.tsv
-*.parquet
-*.feather
-*.npz
-*.npy
-!requirements.txt
-
 # ---------- 系统文件 ----------
 .DS_Store
 Thumbs.db
